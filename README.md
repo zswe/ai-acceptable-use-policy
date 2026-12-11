@@ -26,6 +26,7 @@ Plain-English, 1-page **AI acceptable-use policy templates** and **AI safety che
 
 - **Interactive AI Acceptable-Use Policy Customiser:** https://tautraining.com/resources/ai-acceptable-use-policy
 - **Printable AI Scam Checklist:** https://tautraining.com/resources/ai-scam-checklist
+- **Workplace AI Adoption, Policy & Scam Statistics (2026):** https://tautraining.com/resources/workplace-ai-stats
 - **Plain-English AI Glossary (35+ terms):** https://tautraining.com/resources/ai-glossary
 - **Free AI Prompt Library:** https://tautraining.com/prompts
 - **One-Minute AI Video Lessons (first 5 free):** https://tautraining.com/courses
