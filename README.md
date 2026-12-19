@@ -25,6 +25,7 @@ Plain-English, 1-page **AI acceptable-use policy templates** and **AI safety che
 ## More Free Plain-English AI Resources
 
 - **Interactive AI Acceptable-Use Policy Customiser:** https://tautraining.com/resources/ai-acceptable-use-policy
+- **Claude Project 3-File Starter Pack & Privacy Checklist:** https://github.com/zswe/claude-project-starter-pack ([web version](https://tautraining.com/resources/claude-project-starter))
 - **Printable AI Scam Checklist:** https://tautraining.com/resources/ai-scam-checklist
 - **Workplace AI Adoption, Policy & Scam Statistics (2026):** https://tautraining.com/resources/workplace-ai-stats
 - **Plain-English AI Glossary (35+ terms):** https://tautraining.com/resources/ai-glossary
